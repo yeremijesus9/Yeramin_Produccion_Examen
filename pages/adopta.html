@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="rellena nuestro formulario de adopcion y da el primer paso para cambiar la vida de un animal. proceso sencillo y guiado.">
+    <title>solicitud de adopcion - formulario para adoptar una mascota</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../img/huella4.png">
+</head>
+<body>
+
+    <header>
+        <h1>AdoptaUnAmigo</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="mascotas.html">Mascotas</a></li>
+                <li><a href="adopta.html">Adoptar</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulario">
+            <h2>Formulario de Adopcion</h2>
+            <h3>Dejanos tus datos y te contactaremos</h3>
+            <form action="adopta.html" method="get">
+                
+                <div class="grupo-formulario">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="Tu@email.com">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="mascota">Mascota:</label>
+                    <select id="mascota" name="mascota" required>
+                        <option value="">--selecciona--</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="indiferente">Indiferente, Adoro los animales</option>
+                    </select>
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="telefono">Telefono:</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Tu telefono">
+                </div>
+
+                <div class="grupo-formulario">
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuentanos un poco de ti..."></textarea>
+                </div>
+
+                <div class="privacidad-formulario">
+                    <input type="checkbox" id="privacidad" name="privacidad" value="si" required>
+                    <label for="privacidad">Acepto la politica de privacidad</label>
+                </div>
+
+                <button type="submit" id="btn-enviar" disabled>Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Creado por Yeramin Jesus Peralta Javier</p>
+    </footer>
+
+    <script src="../js/adopta.js"></script>
+</body>
+</html>

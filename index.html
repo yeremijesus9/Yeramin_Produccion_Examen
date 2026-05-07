@@ -1,10 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AdoptaUnAmigo</title>
+    <meta name="description" content="AdoptaUnAmigo es una plataforma dedicada a la adopcion responsable de mascotas. dale una segunda oportunidad a un perro o gato del refugio.">
+    <title>AdoptaUnAmigo - encuentra a tu companero ideal hoy mismo</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/huella4.png">
 </head>
 <body>
 
@@ -12,68 +14,38 @@
         <h1>AdoptaUnAmigo</h1>
         <nav>
             <ul>
-                <li><a href="#index.html">Inicio</a></li>
-                <li><a href="#formulario">Adoptar</a></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pages/mascotas.html">Mascotas</a></li>
+                <li><a href="pages/adopta.html">Adoptar</a></li>
+                <li><a href="pages/login.html">Login</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <section id="inicio">
-            <h2>Adopcion de Mascotas</h2>
-            <p>Dale una segunda oportunidad a un animal de refugio.</p>
-            <p>Para conocer la importancia de esto, visita la <a href="https://www.fundacion-affinity.org/" target="_blank" rel="noopener noreferrer">Fundación Affinity</a>.</p>
+            <h2>Adopcion de mascotas</h2>
+            <p><strong>¡Hola! Que bueno que te hayas pasado por aqui.</strong> En AdoptaUnAmigo nuestra mision es simple: que ningun animal se quede sin el carino de una familia. No somos una tienda, somos el puente para que encuentres a tu nuevo mejor amigo.</p>
+            
             <img src="img/AdoptaUnAmigo.jpg" alt="logo de adopta un amigo" class="logo-img">
         </section>
 
-        <section id="formulario">
-            <h2>Solicitud de Adopcion</h2>
-            <h3>Dejanos tus datos y te contactaremos</h3>
-            <form action="index.html" method="get">
-                
-                <div class="grupo-formulario">
-                    <label for="nombre">Nombre:</label>
-                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
-                </div>
-
-                <div class="grupo-formulario">
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
-                </div>
-
-                <div class="grupo-formulario">
-                    <label for="mascota">Mascota:</label>
-                    <select id="mascota" name="mascota" required>
-                        <option value="">--Selecciona--</option>
-                        <option value="perro">Perro</option>
-                        <option value="gato">Gato</option>
-                        <option value="indiferente">Indiferente, adoro los animales</option>
-                    </select>
-                </div>
-
-                <div class="grupo-formulario">
-                    <label for="telefono">Telefono:</label>
-                    <input type="tel" id="telefono" name="telefono" required placeholder="Tu telefono">
-                </div>
-
-                <div class="grupo-formulario">
-                    <label for="mensaje">Mensaje:</label>
-                    <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntanos un poco de ti..."></textarea>
-                </div>
-
-                <div class="privacidad-formulario">
-                    <input type="checkbox" id="privacidad" name="privacidad" value="si" required>
-                    <label for="privacidad">Acepto la política de privacidad</label>
-                </div>
-
-                <button type="submit">Enviar</button>
-            </form>
+        <section id="compromiso">
+            <h2>Nuestro Compromiso</h2>
+            <ul>
+                <li><strong>Salud:</strong> Todos nuestros animales se entregan vacunados y revisados.</li>
+                <li><strong>Apoyo:</strong> Te ayudamos durante los primeros dias de adaptacion en casa.</li>
+                <li><strong>Corazon:</strong> Buscamos el hogar perfecto para cada caracter, no solo "vender" una idea.</li>
+            </ul>
+            <p>Si quieres saber mas sobre la importancia de adoptar, echa un vistazo a la <a href="https://www.fundacion-affinity.org/" target="_blank" rel="noopener noreferrer">Fundacion Affinity</a>.</p>
         </section>
     </main>
 
     <footer>
         <p>&copy; 2026 - Creado por Yeramin Jesus Peralta Javier</p>
+        <p id="fecha-actual"></p>
     </footer>
 
+    <script src="js/index.js"></script>
 </body>
-</html>
+</html> 
